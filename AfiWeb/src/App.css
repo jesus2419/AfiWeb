@@ -6,19 +6,22 @@
 
 .navbar {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
   gap: 20px;
   padding: 20px 28px;
   background: #ffffff;
   border-bottom: 1px solid rgba(34, 36, 38, 0.08);
   box-shadow: 0 1px 20px rgba(23, 25, 34, 0.06);
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
 }
 
 .navbar__brand {
   display: flex;
   align-items: center;
+  flex: 0 0 auto;
   min-width: 120px;
 }
 
@@ -30,6 +33,10 @@
 .navbar__center {
   flex: 1 1 620px;
   min-width: 320px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
 
 .navbar__search-box {
@@ -40,6 +47,8 @@
   background: #f2f4ff;
   border: 1px solid #d7dbef;
   border-radius: 14px;
+  min-width: 0;
+  width: 100%;
 }
 
 .navbar__search-input {
@@ -66,14 +75,17 @@
 }
 
 .navbar__panel {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 10px;
-  margin-top: 12px;
+  margin-top: 0;
+  padding-top: 12px;
+  width: 100%;
 }
 
 .navbar__panel a {
   display: inline-flex;
+  justify-content: center;
   align-items: center;
   padding: 10px 14px;
   border-radius: 999px;
@@ -94,9 +106,10 @@
 
 .navbar__actions {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 12px;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
+  min-width: 0;
 }
 
 .navbar__select {
@@ -169,23 +182,18 @@
   border: 0;
 }
 
-@media (max-width: 860px) {
-  .navbar {
-    justify-content: center;
-    text-align: center;
-  }
+.navbar__panel::-webkit-scrollbar,
+.navbar::-webkit-scrollbar {
+  height: 6px;
+}
 
-  .navbar__center,
-  .navbar__actions,
-  .navbar__brand {
-    width: 100%;
-  }
+.navbar__panel::-webkit-scrollbar-thumb,
+.navbar::-webkit-scrollbar-thumb {
+  background: rgba(79, 111, 255, 0.3);
+  border-radius: 999px;
+}
 
-  .navbar__search-box {
-    grid-template-columns: 1fr;
-  }
-
-  .navbar__actions {
-    justify-content: center;
-  }
+.navbar__panel::-webkit-scrollbar-track,
+.navbar::-webkit-scrollbar-track {
+  background: transparent;
 }
