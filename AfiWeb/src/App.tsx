@@ -60,6 +60,37 @@ function App() {
           <p>Este ejemplo muestra la barra de navegación con logo, búsqueda, panel de enlaces y acciones.</p>
         </section>
       </main>
+
+      <footer className="footer">
+        <div className="footer__top">
+          <div className="footer__spacer" />
+
+          <img src={logo} alt="Afi logo" className="footer__logo" />
+
+          <div className="footer__social">
+            <a href="#" aria-label="Facebook" className="footer__social-link">
+              F
+            </a>
+            <a href="#" aria-label="Instagram" className="footer__social-link">
+              I
+            </a>
+            <a href="#" aria-label="YouTube" className="footer__social-link">
+              Y
+            </a>
+            <a href="#" aria-label="X" className="footer__social-link">
+              X
+            </a>
+          </div>
+        </div>
+
+        <nav className="footer__nav" aria-label="Footer navigation">
+          {navItems.map((item) => (
+            <a key={`footer-${item}`} href="#">
+              {item}
+            </a>
+          ))}
+        </nav>
+      </footer>
     </div>
   )
 }
