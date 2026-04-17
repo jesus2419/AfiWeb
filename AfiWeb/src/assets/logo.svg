@@ -1,0 +1,6 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="120" height="120" rx="28" fill="#4F6FFF"/>
+  <path d="M34 44H56C62.6274 44 68 49.3726 68 56V64C68 70.6274 62.6274 76 56 76H34V44Z" fill="white"/>
+  <path d="M74 44H86C92.6274 44 98 49.3726 98 56V64C98 70.6274 92.6274 76 86 76H74V44Z" fill="#8BA5FF"/>
+  <text x="34" y="102" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">AFI</text>
+</svg>
